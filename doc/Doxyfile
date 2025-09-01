@@ -1,0 +1,13 @@
+PROJECT_NAME = "Epidemic"
+
+INPUT                  = ./src \
+                         ./include \
+                         ./include/epidemic_sim \
+                         ./include/citizen_manager/ \
+                         ./include/press_agency
+
+FILE_PATTERNS          = *.c *.h
+
+OUTPUT_DIRECTORY = "doc/"
+GENERATE_HTML = YES
+GENERATE_LATEX = NO
